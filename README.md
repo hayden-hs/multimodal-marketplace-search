@@ -52,4 +52,18 @@ Use `--image photo.jpg --hint "Galaxy A9 phone case"` in place of `--query 2597`
 
 ## Data credit
 
-[Amazon Berkeley Objects](https://www.amazon.science/code-and-datasets/amazon-berkeley-objects-abo-dataset) includes products and images © Amazon.com. Matthieu Guillaumin, Thomas Dideriksen, Kenan Deng, Himanshu Arora, Jasmine Collins and Jitendra Malik built the dataset, archives and benchmarks. The listing archive identifies [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This project selects a subset, constructs queries and reports derived ranks. The source listings and images stay local.
+The listings, images and image metadata in [Amazon Berkeley Objects (ABO)](https://amazon-berkeley-objects.s3.us-east-1.amazonaws.com/index.html#download) are © Amazon.com and licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Both `abo-listings.tar` and `abo-images-small.tar` include `LICENSE-CC-BY-4.0.txt`.
+
+The [2022 paper](https://amazon-berkeley-objects.s3.us-east-1.amazonaws.com/static_html/ABO_CVPR2022.pdf#page=2) describes the original non-commercial license, CC BY-NC 4.0. The [AWS Open Data Registry](https://registry.opendata.aws/amazon-berkeley-objects/) confirms that all ABO assets moved to CC BY 4.0 in 2023.
+
+The [dataset, archives and benchmarks](https://amazon-berkeley-objects.s3.us-east-1.amazonaws.com/index.html#attribution) were built by Matthieu Guillaumin, Thomas Dideriksen, Kenan Deng, Himanshu Arora, Arnab Dhua, Xi (Brian) Zhang, Tomas Yago-Vicente, Jasmine Collins, Shubham Goel and Jitendra Malik.
+
+This project selects a subset of listings, constructs queries and reports derived ranks. The original listings and images stay local.
+
+## Model license and intended use
+
+OpenAI publishes its [CLIP implementation](https://github.com/openai/CLIP/blob/main/LICENSE) under MIT. The [pinned CLIP ViT-B/32 model card](https://huggingface.co/openai/clip-vit-base-patch32/blob/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/README.md) does not specify a separate license for the weights. It describes research use and places deployment outside its intended scope.
+
+## Code license
+
+The original code in this repository is licensed under the [MIT License](LICENSE). Third-party datasets, model weights and libraries retain their own terms.
