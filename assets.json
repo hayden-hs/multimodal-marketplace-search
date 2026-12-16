@@ -1,0 +1,38 @@
+[
+  {
+    "path": "clip/preprocessor_config.json",
+    "url": "https://huggingface.co/openai/clip-vit-base-patch32/resolve/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json",
+    "sha256": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd",
+    "size": 316
+  },
+  {
+    "path": "clip/config.json",
+    "url": "https://huggingface.co/openai/clip-vit-base-patch32/resolve/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json",
+    "sha256": "b575ef3c36f2a057fa19e221650105052d61cc9c1a972ec15019c6261ec98770",
+    "size": 4186
+  },
+  {
+    "path": "clip/pytorch_model.bin",
+    "url": "https://huggingface.co/openai/clip-vit-base-patch32/resolve/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/pytorch_model.bin",
+    "sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+    "size": 605247071
+  },
+  {
+    "path": "abo-listings.tar",
+    "url": "https://amazon-berkeley-objects.s3.amazonaws.com/archives/abo-listings.tar",
+    "sha256": "b7f7ceacb328fa5ab6e143b88e1f948443a877cfc95b67ff09c8ebabd50644e3",
+    "size": 87480320
+  },
+  {
+    "path": "abo-images-small.tar",
+    "url": "https://amazon-berkeley-objects.s3.amazonaws.com/archives/abo-images-small.tar",
+    "sha256": "b766c6585c0f882bc64b2315171a0f81c020fc2f46204b2781075198367a01a8",
+    "size": 3253381120
+  },
+  {
+    "path": "images.csv.gz",
+    "url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/metadata/images.csv.gz",
+    "sha256": "915263ef354d7a5d3503e899e610082f510c0011cccd5b4dc4f4c5efa86ef539",
+    "size": 6430535
+  }
+]

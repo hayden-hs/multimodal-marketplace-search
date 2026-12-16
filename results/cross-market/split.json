@@ -1,0 +1,7 @@
+{
+  "test": {
+    "gallery": 100000,
+    "queries": 277
+  },
+  "design": "Second domain's genuine main photo and title. Disjoint query products from primary test. Same frozen weights."
+}

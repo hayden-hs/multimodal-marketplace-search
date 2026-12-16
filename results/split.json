@@ -1,0 +1,101 @@
+{
+  "seed": "abo-cross-view-17",
+  "source_listings": 147702,
+  "unique_pictures": 115500,
+  "discarded_duplicate_gallery_pixels": 9,
+  "overlapping_products": 0,
+  "identical_photos": 0,
+  "identical_query_titles": 0,
+  "dev": {
+    "gallery": 10000,
+    "queries": 500,
+    "common_categories": [
+      [
+        "CELLULAR_PHONE_CASE",
+        232
+      ],
+      [
+        "SHOES",
+        22
+      ],
+      [
+        "GROCERY",
+        21
+      ],
+      [
+        "HOME",
+        15
+      ],
+      [
+        "TABLE",
+        10
+      ],
+      [
+        "HOME_BED_AND_BATH",
+        8
+      ],
+      [
+        "LIGHT_BULB",
+        7
+      ],
+      [
+        "HOME_FURNITURE_AND_DECOR",
+        7
+      ],
+      [
+        "SOFA",
+        6
+      ],
+      [
+        "CHAIR",
+        6
+      ]
+    ]
+  },
+  "test": {
+    "gallery": 100000,
+    "queries": 5000,
+    "common_categories": [
+      [
+        "CELLULAR_PHONE_CASE",
+        2470
+      ],
+      [
+        "GROCERY",
+        244
+      ],
+      [
+        "SHOES",
+        179
+      ],
+      [
+        "HOME",
+        118
+      ],
+      [
+        "CHAIR",
+        99
+      ],
+      [
+        "HOME_FURNITURE_AND_DECOR",
+        78
+      ],
+      [
+        "HOME_BED_AND_BATH",
+        71
+      ],
+      [
+        "FINENECKLACEBRACELETANKLET",
+        60
+      ],
+      [
+        "HEALTH_PERSONAL_CARE",
+        56
+      ],
+      [
+        "OFFICE_PRODUCTS",
+        52
+      ]
+    ]
+  }
+}
